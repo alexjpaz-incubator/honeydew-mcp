@@ -1,0 +1,9 @@
+// The Worker as Cloudflare runs it for someone who has signed in.
+{
+  "name": "honeydew-mcp",
+  "main": "../src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "services": [{ "binding": "HONEYDEW", "service": "honeydew", "entrypoint": "OurWorkers" }],
+  "access": { "dev": { "aud": "test", "identity": { "email": "someone@example.com" } } }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "honeydew-mcp",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // Calls the Honeydew Worker directly, behind its sign-in. Honeydew owns the data and its rules.
+  "services": [{ "binding": "HONEYDEW", "service": "honeydew", "entrypoint": "OurWorkers" }],
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,11 @@
+// The real Honeydew without Workers AI, which needs a Cloudflare account even in local tests.
+{
+  "name": "honeydew",
+  "main": "../.honeydew/src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "food-inventory", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "../.honeydew/migrations" }
+  ],
+  "r2_buckets": [{ "binding": "PHOTOS", "bucket_name": "food-inventory-photos" }]
+}
